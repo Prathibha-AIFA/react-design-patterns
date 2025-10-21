@@ -1,0 +1,95 @@
+/* Reset some basic styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body styling */
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar styling */
+nav {
+  padding: 1rem 2rem;
+  background-color: #007bff;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+/* Page container */
+.page-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 1rem;
+  color: #007bff;
+  text-align: center;
+}
+
+/* Card styling */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: #fafafa;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+/* Card buttons */
+.card button,
+button {
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: opacity 0.2s ease;
+}
+
+.card button:hover,
+button:hover {
+  opacity: 0.8;
+}
+
+/* Task title */
+.card h4 {
+  margin-bottom: 0.5rem;
+}
+
+/* Status text */
+.card p {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Disabled button style */
+button:disabled {
+  background-color: #dc3545; /* red */
+  cursor: not-allowed;
+  opacity: 0.8;
+}
